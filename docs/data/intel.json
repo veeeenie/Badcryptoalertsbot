@@ -1,196 +1,10 @@
 {
- "generated_at": "2026-11-22T02:25:59Z",
+ "generated_at": "2026-11-29T02:26:48Z",
  "coins": {
-  "APE": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-15T02:26:14Z",
-   "about": "ApeCoin is the governance and utility token of the ApeCoin DAO and the Bored Ape Yacht Club / Yuga Labs ecosystem. It also pays gas on ApeChain, an Arbitrum-based chain for NFT, gaming and culture apps.",
-   "competitors": [
-    "Immutable (IMX)",
-    "Ronin (RON)",
-    "Gala (GALA)",
-    "The Sandbox (SAND)"
-   ],
-   "about_checked_at": "2026-11-12T02:25:18Z",
-   "stance": "neutral",
-   "summary": "APE vesting is finished (last unlock Mar 17, 2026), so no new supply is coming. ApeCo's restructuring overview is no clear catalyst, leaving the bearish chart to technicals and sentiment.",
-   "news": [
-    {
-     "title": "ApeCo outlines its portfolio around ApeChain, BAYC and Otherside as stewardship of some Yuga collections changes hands",
-     "url": "https://tokenpost.com/news/business/52789",
-     "date": "Nov 9",
-     "new": true
-    }
-   ],
-   "unlocks": []
-  },
-  "ZEC": {
-   "side": "long",
-   "label": "bullish",
-   "checked_at": "2026-11-15T02:26:14Z",
-   "about": "Zcash is a privacy-focused proof-of-work cryptocurrency that supports shielded (encrypted) transactions using zero-knowledge proofs. ZEC is used for payments and paying fees, and is mined with a fixed 21M supply cap.",
-   "competitors": [
-    "Monero (XMR)",
-    "Dash (DASH)",
-    "Firo (FIRO)",
-    "Secret (SCRT)"
-   ],
-   "about_checked_at": "2026-11-06T02:26:19Z",
-   "stance": "against",
-   "summary": "ETF redemptions keep building and the treasury poll that starts Nov 16 adds governance uncertainty. ZEC is down about 31% on the week near $880, so the news flow works against a long for now.",
-   "news": [
-    {
-     "title": "Spot ZEC ETF (ZCSH) loses about $30.8M from Nov 9 to Nov 13, bringing November redemptions to roughly $43.8M",
-     "url": "https://crypto.news/weekly-crypto-etf-outflows-bitcoin-ethereum-november-13/",
-     "date": "Nov 14",
-     "new": true
-    },
-    {
-     "title": "Nonbinding holder poll runs Nov 16-30 on a plan to move 50,000 ZEC out of the grants treasury and end grants' 8% share of block rewards",
-     "url": "https://www.coingabbar.com/en/how-to-vote-on-zcash-coinholder-poll-shielded-wallet-guide",
-     "date": "Nov 14",
-     "new": true
-    },
-    {
-     "title": "ZEC falls below $1,000 for the first time since September as longs are liquidated",
-     "url": "https://crypto.news/zcash-price-below-1000-grayscale-etf-outflows/",
-     "date": "Nov 11",
-     "new": false
-    }
-   ],
-   "unlocks": []
-  },
-  "XPL": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-15T02:26:14Z",
-   "about": "Plasma is an EVM-compatible Layer-1 built for stablecoin payments, offering zero-fee USDT transfers and anchoring to Bitcoin. XPL is the native token used for gas, validator staking and network rewards.",
-   "competitors": [
-    "Tron (TRX)",
-    "Stable",
-    "Arc (Circle)",
-    "Tempo (Stripe)"
-   ],
-   "about_checked_at": "2026-11-06T02:26:19Z",
-   "stance": "supports",
-   "summary": "XPL sits near all-time lows (about $0.048-0.050) after an operational hiccup at Plasma One. A Nov 25 unlock of roughly 5% of market cap adds supply, which fits the bearish chart.",
-   "news": [
-    {
-     "title": "Plasma One users briefly locked out by a third-party login provider failure; Plasma says funds were unaffected",
-     "url": "https://coinmarketcap.com/cmc-ai/plasma-xpl/latest-updates/",
-     "date": "Nov 12",
-     "new": false
-    },
-    {
-     "title": "Plasma named a platinum sponsor of Binance Blockchain Week Bangkok (Nov 28-29), raising visibility but adding no clear demand",
-     "url": "https://coinmarketcap.com/cmc-ai/plasma-xpl/latest-updates/",
-     "date": "Nov 11",
-     "new": false
-    },
-    {
-     "title": "Binance restores HYPE and APT withdrawals after its October breach; PLASMA withdrawals remain pending security checks",
-     "url": "https://coinalertnews.com/news/2026/11/08/binance-restores-hype-apt-withdrawals",
-     "date": "Nov 8",
-     "new": false
-    }
-   ],
-   "unlocks": [
-    {
-     "date": "Nov 25",
-     "date_iso": "2026-11-25",
-     "amount": "232M XPL",
-     "pct_supply": null,
-     "note": "Monthly vesting to community/ecosystem, private investors and team (2.3% of total supply, about 4.9% of market cap per tokenomics.com). Tokenomist and CMC also list Nov 25 (CMC: ~227.8M).",
-     "source": "https://app.tokenomics.com/tokenomics/plasma/unlocks",
-     "new": false
-    }
-   ]
-  },
-  "ME": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-15T02:26:14Z",
-   "about": "Magic Eden is an NFT and token trading platform that in 2026 closed its Bitcoin and EVM marketplaces to focus on Solana and 'crypto entertainment'. ME is its governance and rewards token, with 15% of platform revenue going to buybacks and staker rewards.",
-   "competitors": [
-    "Tensor (TNSR)",
-    "OpenSea (SEA)",
-    "Blur (BLUR)",
-    "LooksRare (LOOKS)"
-   ],
-   "about_checked_at": "2026-11-05T14:40:28Z",
-   "stance": "neutral",
-   "summary": "No material ME news in the past week, and the next unlock is Dec 10 (22.4M ME, about 4.8% of market cap), outside the 14-day window. The chart has no fresh catalyst behind it.",
-   "news": [],
-   "unlocks": []
-  },
-  "HYPER": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-15T02:26:14Z",
-   "about": "Hyperlane is a permissionless interoperability protocol that lets apps send messages and bridge tokens (Warp Routes) across 150+ chains, including EVM, Solana and Cosmos networks. HYPER is used for staking to secure the network, governance, and rewards for users and chains that expand its use.",
-   "competitors": [
-    "LayerZero (ZRO)",
-    "Wormhole (W)",
-    "Axelar (AXL)",
-    "Chainlink CCIP (LINK)"
-   ],
-   "about_checked_at": "2026-11-11T02:25:51Z",
-   "stance": "supports",
-   "summary": "About 22.26M HYPER (roughly 5.7% of market cap) unlocks Nov 22, mostly to insiders and investors, adding supply in line with the bearish chart. No offsetting news this week.",
-   "news": [],
-   "unlocks": [
-    {
-     "date": "Nov 22",
-     "date_iso": "2026-11-22",
-     "amount": "22.26M HYPER",
-     "pct_supply": null,
-     "note": "Monthly vesting: insiders ~47%, community ~22%, private investors ~20%, foundation ~11%; about 2.2% of total supply and 5.7% of market cap per Tokenomics.com.",
-     "source": "https://app.tokenomics.com/tokenomics/hyperlane/unlocks",
-     "new": false
-    }
-   ]
-  },
-  "SYRUP": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-15T02:26:14Z",
-   "about": "Maple Finance is an onchain lending platform making overcollateralized loans to institutions and offering yield products such as syrupUSDC. SYRUP is its governance token, and part of protocol revenue buys it back.",
-   "competitors": [
-    "Aave (Horizon)",
-    "Centrifuge",
-    "Goldfinch",
-    "Clearpool"
-   ],
-   "about_checked_at": "2026-11-13T02:27:14Z",
-   "stance": "supports",
-   "summary": "Leadership exits and shrinking syrupUSDC assets keep sentiment negative (SYRUP about $0.107, down about 23% in 7 days). The reserves check is partial reassurance that could spark short-covering bounces; no unlocks remain.",
-   "news": [
-    {
-     "title": "Maple runs an out-of-cycle proof of reserves showing about $1.89B collateral and syrup pools 138-156% overcollateralized, amid withdrawal worries",
-     "url": "https://cryptonews.net/news/defi/33751080/",
-     "date": "Nov 14",
-     "new": true
-    },
-    {
-     "title": "Maple co-founder Joe Flanagan and COO Ryan O'Shea leave after a strategy split with the CEO",
-     "url": "https://cointelegraph.com/news/maple-finance-strategy-rift-co-founder-coo-exit",
-     "date": "Nov 12",
-     "new": false
-    },
-    {
-     "title": "SYRUP falls almost 50% in four weeks while lending assets shrink and buybacks stay small",
-     "url": "https://thedefiant.io/news/tokens/maple-s-syrup-nearly-halves-as-lending-assets-shrink",
-     "date": "Nov 10",
-     "new": false
-    }
-   ],
-   "unlocks": []
-  },
   "VVV": {
    "side": "long",
    "label": "bullish",
-   "checked_at": "2026-11-22T02:25:59Z",
+   "checked_at": "2026-11-29T02:26:48Z",
    "about": "Venice is a privacy-first AI platform offering private, uncensored access to text, image and code models via app and API. Staking VVV gives a share of free API inference capacity, and part of supply is burned.",
    "competitors": [
     "Bittensor (TAO)",
@@ -199,54 +13,19 @@
     "Morpheus (MOR)"
    ],
    "about_checked_at": "2026-11-05T14:40:28Z",
-   "stance": "supports",
-   "summary": "New exchange access (CoinJar, Poloniex, HTX) and a Hayes-linked wallet receiving VVV give the long a supportive backdrop, and no cliff unlocks are scheduled. Ongoing emissions still exceed the monthly burns, so supply keeps growing slowly.",
+   "stance": "against",
+   "summary": "A dispute over Venice's privacy claims, whale unstake requests and a founder-linked transfer to Coinbase knocked about 15% off VVV after a 33% weekly run, which works against the long. No dated unlock falls in the window; staking emissions (~167K VVV a month) continue, partly offset by burns.",
    "news": [
     {
-     "title": "Poloniex opens VVV deposits and HTX opens deposits with trading to follow, widening exchange access",
-     "url": "https://www.coingabbar.com/en/venice-token-price-prediction-vvv-listings",
-     "date": "Nov 21",
+     "title": "VVV drops about 15% after a researcher disputes Venice's privacy claims; whale wallets request ~700K VVV in unstakes and a founder-linked wallet sends 81K VVV to Coinbase",
+     "url": "https://www.kucoin.com/news/flash/vvv-drops-15-amid-privacy-fud-and-whale-unstaking",
+     "date": "Nov 26",
      "new": true
     },
     {
-     "title": "CoinJar lists VVV for buying, selling, storing and sending",
-     "url": "https://www.coinjar.com/global/blog/new-token-alert-venice-token-vvv-has-arrived",
-     "date": "Nov 20",
-     "new": true
-    },
-    {
-     "title": "Wallet linked to Arthur Hayes receives about 15K VVV (~$306K) from a Flowdesk wallet; terms not disclosed, so a purchase is unconfirmed",
-     "url": "https://crypto.news/is-arthur-hayes-buying-the-dip-after-moving-5m-in-usdc/",
-     "date": "Nov 20",
-     "new": true
-    }
-   ],
-   "unlocks": []
-  },
-  "XMR": {
-   "side": "long",
-   "label": "bullish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "Monero is a privacy-focused proof-of-work cryptocurrency where sender, receiver and amount are hidden by default. XMR is used for private payments and has a small perpetual tail emission.",
-   "competitors": [
-    "Zcash (ZEC)",
-    "Dash (DASH)",
-    "Firo (FIRO)"
-   ],
-   "about_checked_at": "2026-11-06T02:26:19Z",
-   "stance": "neutral",
-   "summary": "The XMR1 crash hit a wrapped token from Wagyu, not Monero itself, but it adds to negative sentiment after a roughly 20% weekly drop and recent delistings. The clean FCMP++ audit is a longer-term positive with no activation date, so it is unlikely to drive price right away.",
-   "news": [
-    {
-     "title": "Wagyu's wrapped XMR1 token collapses over 99% after an issuer-linked wallet sells about $13.5M on Hyperliquid; native Monero not affected",
-     "url": "https://www.coindesk.com/markets/2026/11/20/wrapped-monero-token-plunges-99-as-issuer-linked-wallet-sells-usd13-5-million",
-     "date": "Nov 20",
-     "new": true
-    },
-    {
-     "title": "zkSecurity audit of the FCMP++ privacy upgrade finds no high or medium severity issues; no hard-fork date yet",
-     "url": "https://coinmarketcap.com/community/articles/6afd23ed0b240b55466a89db",
-     "date": "Nov 18",
+     "title": "Erik Voorhees says 'private' models rely on zero-data-retention deals and agrees 'self-hosted' wording needs clarifying",
+     "url": "https://www.techflowpost.com/en-US/newsletter/147050/erik-voorhees-responds-to-venice-ai-privacy-controversy",
+     "date": "Nov 26",
      "new": true
     }
    ],
@@ -255,7 +34,7 @@
   "FOGO": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
+   "checked_at": "2026-11-29T02:26:48Z",
    "about": "Fogo is a Solana-VM-compatible Layer-1 built for low-latency on-chain trading. FOGO pays gas, is staked to secure the network and funds ecosystem incentives.",
    "competitors": [
     "Solana (SOL)",
@@ -264,25 +43,15 @@
     "MegaETH"
    ],
    "about_checked_at": "2026-11-05T14:40:28Z",
-   "stance": "supports",
-   "summary": "An investor and insider unlock on Nov 26 (about 2.4% of market cap per DropsTab) adds sell-side supply that fits the short. No major news this week; Bitget's early-November delisting still limits liquidity.",
+   "stance": "neutral",
+   "summary": "No price-moving news dated Nov 22-29; the Nov 26 unlock has passed. The next unlock (~171.5M FOGO, 1.7% of total supply, per tokenomics.com) is Dec 15, just outside the window.",
    "news": [],
-   "unlocks": [
-    {
-     "date": "Nov 26",
-     "date_iso": "2026-11-26",
-     "amount": "128.63M FOGO",
-     "pct_supply": null,
-     "note": "Core contributors, Echo raise investors, institutional investors and advisors. Tokenomist dates the next unlock Nov 26 (no amount given). DropsTab shows 128.63M FOGO due in 4 days (1.29% of total supply, ~2.39% of market cap). Tokenomics.com lists 171.5M FOGO on its monthly schedule but dates its events the 15th (Nov 15, Dec 15), so amount and date differ there.",
-     "source": "https://tokenomist.ai/fogo",
-     "new": true
-    }
-   ]
+   "unlocks": []
   },
   "SOPH": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
+   "checked_at": "2026-11-29T02:26:48Z",
    "about": "Sophon was a consumer-focused Ethereum L2 built on ZKsync tech that is shutting its chain to focus on apps on Base. SOPH was its gas, staking and governance token and is migrating to an Ethereum ERC-20.",
    "competitors": [
     "Abstract",
@@ -292,112 +61,18 @@
    ],
    "about_checked_at": "2026-11-05T14:40:28Z",
    "stance": "supports",
-   "summary": "Sophon is shutting down its mainnet on Nov 30 (withdrawals by Nov 25), Upbit ended SOPH trading on Nov 16, and about 170M SOPH unlocks on Nov 28. All of this points in the short's favor, but thin liquidity can cause sharp squeezes.",
+   "summary": "Exchanges are dropping Sophon-network support before the Nov 30 mainnet shutdown, which leans toward the short, though the shutdown was already known. The next monthly unlock (~169.4M SOPH) is Dec 28, outside the window.",
    "news": [
     {
-     "title": "Upbit ends SOPH trading on its KRW, BTC and USDT markets on Nov 16; withdrawals stay open until Dec 16",
-     "url": "https://panews.io/articles/01a13e62-0d8d-70f4-8d81-a0c73c28da8f",
-     "date": "Nov 16",
-     "new": true
-    }
-   ],
-   "unlocks": [
-    {
+     "title": "Phemex ends SOPH deposits and withdrawals on the Sophon network from Nov 25, citing unstable node support",
+     "url": "https://phemex.com/announcements/delisting-discontinuation-notice-blast-and-sophon-networks",
      "date": "Nov 24",
-     "date_iso": "2026-11-24",
-     "amount": "12.82M SOPH",
-     "pct_supply": null,
-     "note": "Single source: DropsTab shows it due in 2 days (0.13% of total supply, ~0.25% of market cap). Not listed by Tokenomics.com; Tokenomist shows no upcoming events.",
-     "source": "https://dropstab.com/coins/sophon/vesting",
      "new": true
     },
     {
-     "date": "Nov 28",
-     "date_iso": "2026-11-28",
-     "amount": "169.4M SOPH",
-     "pct_supply": null,
-     "note": "Private investors, insiders and community. Tokenomics.com: 169.45M SOPH on Nov 28 (1.7% of total supply, 3.1% of market cap). DropsTab shows about 169.9M across three tranches due in 6 days, which matches Nov 28. Tokenomist shows no upcoming events.",
-     "source": "https://app.tokenomics.com/tokenomics/sophon/unlocks",
-     "new": true
-    }
-   ]
-  },
-  "2Z": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "DoubleZero is a high-performance fiber network for Solana and other chains' validators, aimed at cutting latency and bandwidth costs. 2Z pays for network access and rewards bandwidth contributors.",
-   "competitors": [
-    "Jito (JTO)",
-    "bloXroute",
-    "Solana infra relays",
-    "Fluence (FLT)"
-   ],
-   "about_checked_at": "2026-11-05T14:40:28Z",
-   "stance": "supports",
-   "summary": "No new catalyst this week, and the Kalshi/Edge data deal was already known. About 135.4M 2Z (1.4% of total supply) unlocks on Dec 2, mostly to insiders, which adds supply while the token sits near its lows.",
-   "news": [],
-   "unlocks": [
-    {
-     "date": "Dec 2",
-     "date_iso": "2026-12-02",
-     "amount": "135.4M 2Z",
-     "pct_supply": null,
-     "note": "Insiders ~78.5%, private investors ~18.5%, community ~3.1%. Tokenomics.com puts it at 1.4% of total supply and ~2.6% of market cap. A CoinMarketCap tracker estimate and DropsTab also list a Dec 2 event; neither gives a percent of circulating supply. Separate ~31M 2Z/week linear releases are also estimated.",
-     "source": "https://app.tokenomics.com/tokenomics/doublezero/unlocks",
-     "new": true
-    }
-   ]
-  },
-  "TRUMP": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "Official Trump (TRUMP) is a Solana memecoin tied to Donald Trump and run by Fight Fight Fight LLC. It has no protocol use beyond speculation and holder perks such as gala dinner access for top wallets.",
-   "competitors": [
-    "Melania Meme (MELANIA)",
-    "World Liberty Financial (WLFI)",
-    "Bonk (BONK)",
-    "dogwifhat (WIF)"
-   ],
-   "about_checked_at": "2026-11-22T02:25:59Z",
-   "stance": "supports",
-   "summary": "TRUMP is at record lows below $1, and demand for the Nov 22 holder gala collapsed 94% compared with the first one, so the gala passing today removes a reason to hold. No unlock cliff is scheduled in the window, but insider wallets keep releasing about 6.3M TRUMP a week (~0.5% of float) under linear vesting.",
-   "news": [
-    {
-     "title": "Reuters: interest in the third Trump memecoin dinner fades, with the 130 qualifying wallets holding only $8.6M, as TRUMP hits record lows",
-     "url": "https://www.devdiscourse.com/article/international/4007629-interest-in-trumps-meme-coin-dinner-fades-as-trump-sinks-to-record-lows",
-     "date": "Nov 16",
-     "new": true
-    },
-    {
-     "title": "A gala seat that once needed ~$55K of TRUMP was reportedly won with a $518 buy; the token is down about 98% from its peak, and Democrats plan oversight",
-     "url": "https://247wallst.com/investing/cryptocurrency/2026/11/20/dinner-with-trump-once-took-at-least-55000-of-his-meme-coin-now-518-gets-you-in-with-trumps-meme-coin-down-98-from-its-2025-high/",
-     "date": "Nov 20",
-     "new": true
-    }
-   ],
-   "unlocks": []
-  },
-  "JTO": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "Jito is Solana's largest liquid-staking and MEV infrastructure project (JitoSOL, the Jito block engine and the Block Assembly Marketplace). JTO is its governance token, with JTX platform revenue going to buybacks and burns under JIP-38.",
-   "competitors": [
-    "Marinade (MNDE)",
-    "Sanctum (CLOUD)",
-    "Jupiter (JupSOL / JUP)",
-    "Lido (LDO)"
-   ],
-   "about_checked_at": "2026-11-06T02:26:19Z",
-   "stance": "neutral",
-   "summary": "JTO's vesting schedule ended with the Nov 7 unlock, so no new supply is due. This week's only news is the Jito CEO's call for more focus on security, which does not change the token, so the short rests on the chart alone.",
-   "news": [
-    {
-     "title": "Jito Labs CEO Lucas Bruder urges crypto builders to slow down and fix security gaps; Jito is adding security staff",
-     "url": "https://theblock.co/news/ecosystems/2026-11-17-jito-lucas-bruder-crypto-builders-need-slow-down-fix-security-weaknesses-442850",
-     "date": "Nov 17",
+     "title": "Sophon Chain withdrawals close Nov 25 ahead of the Nov 30 mainnet shutdown; Bithumb withdrawals end Dec 16, ERC-20 SOPH unaffected",
+     "url": "https://cryptonews.net/news/altcoins/33805381/",
+     "date": "Nov 25",
      "new": true
     }
    ],
@@ -406,7 +81,7 @@
   "HEMI": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
+   "checked_at": "2026-11-29T02:26:48Z",
    "about": "Hemi is a modular Layer-2 that joins Bitcoin and Ethereum, anchoring state to Bitcoin so developers can build BTC DeFi with EVM tools. HEMI pays network fees and is staked as veHEMI for governance and yield.",
    "competitors": [
     "Stacks (STX)",
@@ -416,7 +91,7 @@
    ],
    "about_checked_at": "2026-11-05T14:40:28Z",
    "stance": "supports",
-   "summary": "There is no fresh Hemi news. The Nov 29 unlock of ~341M HEMI (3.4% of total supply, ~11% of market cap) goes mostly to investors and insiders, a large supply overhang a week out.",
+   "summary": "Today's ~341.2M HEMI unlock (about 11% of market cap, mostly investors and insiders) adds supply, which supports the short. No fresh news; the next unlock is around Dec 29.",
    "news": [],
    "unlocks": [
     {
@@ -424,74 +99,165 @@
      "date_iso": "2026-11-29",
      "amount": "341.2M HEMI",
      "pct_supply": null,
-     "note": "Re-verified on tokenomics.com: private investors 34.2%, insiders 30.5%, community 20.4%, foundation 14.8%; 3.4% of total supply and ~11% of market cap. Circulating supply is ~4.25B. DropsTab and CryptoRank could not be loaded to cross-check.",
+     "note": "Private investors 34.2%, insiders 30.5%, community 20.4%, foundation 14.8%; 3.4% of total supply, ~11% of market cap (tokenomics.com). TokenPost's Nov 23 weekly roundup also lists HEMI for Nov 29.",
      "source": "https://app.tokenomics.com/tokenomics/hemi/unlocks",
      "new": false
     }
    ]
   },
-  "ACE": {
+  "2Z": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "Fusionist (ACE) is a Web3 gaming project with sci-fi strategy titles and its own Endurance chain. ACE is the gas token and in-game currency for that ecosystem.",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "DoubleZero is a high-performance fiber network for Solana and other chains' validators, aimed at cutting latency and bandwidth costs. 2Z pays for network access and rewards bandwidth contributors.",
    "competitors": [
-    "Gala (GALA)",
-    "Illuvium (ILV)",
-    "Beam (BEAM)",
-    "Xai (XAI)"
+    "Jito (JTO)",
+    "bloXroute",
+    "Solana infra relays",
+    "Fluence (FLT)"
    ],
-   "about_checked_at": "2026-11-22T02:25:59Z",
-   "stance": "neutral",
-   "summary": "No ACE-specific news was found for Nov 15-22, and the next monthly unlock (about 2.97M ACE on Dec 18) falls outside the window. The Nov 18 unlock already passed, and price fell about 12% in the three days after it.",
-   "news": [],
-   "unlocks": []
-  },
-  "BOME": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "BOOK OF MEME is a Solana memecoin themed around permanently storing meme culture on decentralized storage. BOME has no real utility and trades on speculation and community attention.",
-   "competitors": [
-    "dogwifhat (WIF)",
-    "BONK",
-    "Popcat (POPCAT)",
-    "Pepe (PEPE)"
-   ],
-   "about_checked_at": "2026-11-22T02:25:59Z",
-   "stance": "neutral",
-   "summary": "No catalysts this week: no BOME news since Nov 15 and no vesting, since supply is fully circulating. Price action is driven by memecoin sentiment, and BOME was down about 15% over the past week as of Nov 20.",
-   "news": [],
-   "unlocks": []
-  },
-  "BERA": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "Berachain is an EVM-compatible Layer-1 using Proof-of-Liquidity, where validators direct rewards to liquidity providers. BERA is the gas and staking token, while BGT handles governance and reward emissions.",
-   "competitors": [
-    "Monad",
-    "Sei",
-    "Sonic",
-    "Avalanche"
-   ],
-   "about_checked_at": "2026-11-22T02:25:59Z",
+   "about_checked_at": "2026-11-05T14:40:28Z",
    "stance": "supports",
-   "summary": "The largest BERA treasury company, Greenlane, reported that its holdings' value fell from about $21.8M to $8.5M by Nov 16 while BERA keeps setting record lows, which hurts the treasury-bid story. No discrete unlocks are scheduled through Dec 6, though linear vesting continues.",
+   "summary": "No dated 2Z news this week. The Dec 2 insider unlock of ~135.4M 2Z (about 3.9% of market cap), confirmed by two trackers, adds near-term supply.",
+   "news": [],
+   "unlocks": [
+    {
+     "date": "Dec 2",
+     "date_iso": "2026-12-02",
+     "amount": "135.4M 2Z",
+     "pct_supply": null,
+     "note": "Insider and early rounds (builders, contributors, team, institutions, Malbec Labs, Jump Crypto). CryptoRank 135.39M and DropsTab 135.41M, both 1.35% of total supply; DropsTab ~3.9% of market cap.",
+     "source": "https://dropstab.com/coins/double-zero-crypto-coin/vesting",
+     "new": false
+    }
+   ]
+  },
+  "WLFI": {
+   "side": "short",
+   "label": "bearish",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "World Liberty Financial is a Trump-family-backed DeFi project that issues the USD1 stablecoin and runs a lending market. WLFI is its governance token, used to vote on protocol decisions.",
+   "competitors": [
+    "Ethena",
+    "Sky (MakerDAO)",
+    "Aave",
+    "Ondo"
+   ],
+   "about_checked_at": "2026-11-29T02:26:48Z",
+   "stance": "supports",
+   "summary": "WLFI fell more than 50% on Nov 27-28 to record lows (about $0.016-0.018) while the treasury sold ETH to prop up its Dolomite loan. No unlock is listed in the window, so the move is news- and leverage-driven; after a crash this size, sharp rebounds are possible.",
    "news": [
     {
-     "title": "BERA treasury firm Greenlane reports ~85.8M BERA held; holdings value down to ~$8.5M by Nov 16",
-     "url": "https://www.globenewswire.com/news-release/2026/11/16/3404150/0/en/greenlane-reports-third-quarter-2026-financial-results.html",
-     "date": "Nov 16",
+     "title": "WLFI loses over half its value overnight; World Liberty blames Binance's automatic settlement of WLFI perpetual futures",
+     "url": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+     "date": "Nov 28",
+     "new": true
+    },
+    {
+     "title": "WLFI hits a record low as the project sells ~$20M of ETH at a loss to shore up its Dolomite loan",
+     "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+     "date": "Nov 28",
+     "new": true
+    },
+    {
+     "title": "Reuters: WLFI down around 50% overnight",
+     "url": "https://www.reuters.com/legal/government/trump-backed-world-liberty-crypto-token-falls-around-50-overnight-2026-11-28/",
+     "date": "Nov 28",
      "new": true
     }
    ],
    "unlocks": []
   },
+  "TRUMP": {
+   "side": "short",
+   "label": "bearish",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "Official Trump (TRUMP) is a Solana memecoin tied to Donald Trump and run by Fight Fight Fight LLC. It has no protocol use beyond speculation and holder perks such as gala dinner access for top wallets.",
+   "competitors": [
+    "Melania Meme (MELANIA)",
+    "World Liberty Financial (WLFI)",
+    "Bonk (BONK)",
+    "dogwifhat (WIF)"
+   ],
+   "about_checked_at": "2026-11-22T02:25:59Z",
+   "stance": "supports",
+   "summary": "The Nov 22 holder gala did not lift the price and TRUMP trades below $1 near all-time lows amid political scrutiny. Unlock supply in the window is negligible.",
+   "news": [
+    {
+     "title": "Trump hosts third gala for top TRUMP holders with the token near record lows",
+     "url": "https://www.reuters.com/legal/government/trump-welcome-investors-gala-his-plunging-meme-coin-2026-11-22/",
+     "date": "Nov 22",
+     "new": true
+    },
+    {
+     "title": "TRUMP stays below $1 after the gala, with an all-time low near $0.80 over the weekend",
+     "url": "https://www.forbes.com/sites/siladityaray/2026/11/23/trump-defends-crypto-push-at-meme-coin-dinner-as-his-token-crashes-below-1/",
+     "date": "Nov 23",
+     "new": true
+    },
+    {
+     "title": "CNBC: the gala failed to lift TRUMP",
+     "url": "https://www.cnbc.com/2026/11/23/trump-meme-coin-gala.html",
+     "date": "Nov 23",
+     "new": true
+    }
+   ],
+   "unlocks": [
+    {
+     "date": "Nov 29",
+     "date_iso": "2026-11-29",
+     "amount": "~904K TRUMP",
+     "pct_supply": null,
+     "note": "Small scheduled release (0.09% of total supply); recipients not stated. Listed by CryptoRank only.",
+     "source": "https://cryptorank.io/price/official-trump/vesting",
+     "new": true
+    }
+   ]
+  },
+  "MON": {
+   "side": "short",
+   "label": "bearish",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "Monad is an EVM-compatible Layer-1 that uses parallel execution and pipelined consensus for high throughput. MON pays for gas and is staked to secure the network.",
+   "competitors": [
+    "Sei",
+    "MegaETH",
+    "Solana",
+    "Sui"
+   ],
+   "about_checked_at": "2026-11-29T02:26:48Z",
+   "stance": "supports",
+   "summary": "The Nov 24 cliff released ~16.6B MON to team, investors and treasury, lifting circulating supply to ~25.8B; MON fell about 25% on the week. No unlock falls in the next 14 days (DefiLlama shows the next, ~492.7M MON, on Dec 24).",
+   "news": [
+    {
+     "title": "MON hits a record low (~$0.0091) after the one-year insider cliff released ~16.6B tokens",
+     "url": "https://beincrypto.com/monad-price-record-low-token-unlock/",
+     "date": "Nov 25",
+     "new": true
+    }
+   ],
+   "unlocks": []
+  },
+  "SKR": {
+   "side": "short",
+   "label": "bearish",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "Seeker (SKR) is the token of Solana Mobile's Seeker phone and dApp Store ecosystem. It is used for staking, governance and user/developer rewards, and Solana Mobile buys back and burns it daily from validator and wallet fees.",
+   "competitors": [
+    "Google Play Store",
+    "Apple App Store",
+    "JamboPhone"
+   ],
+   "about_checked_at": "2026-11-29T02:26:48Z",
+   "stance": "neutral",
+   "summary": "No SKR news dated Nov 22-29. The next unlock (100M SKR to the community, ~1% of supply) is Dec 21, outside the window; the small daily buyback-and-burn slightly works against a short.",
+   "news": [],
+   "unlocks": []
+  },
   "BLUR": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
+   "checked_at": "2026-11-29T02:26:48Z",
    "about": "Blur is a pro-trader NFT marketplace and aggregator on Ethereum that also ran Blend, a peer-to-peer NFT lending product. BLUR is its governance token and controls the fee switch.",
    "competitors": [
     "OpenSea",
@@ -501,14 +267,51 @@
    ],
    "about_checked_at": "2026-11-22T02:25:59Z",
    "stance": "supports",
-   "summary": "Blur retired its website in mid-November, and Upbit and Bithumb are set to stop BLUR trading on Nov 30 (announced Oct 30), which removes major Korean liquidity. No discrete unlocks are due, but about 5M BLUR per week still vests continuously.",
-   "news": [],
+   "summary": "Upbit and Bithumb end BLUR trading on Nov 30, removing Korean liquidity as the protocol is frozen with no upgrade path; daily swings of 10-19% are common. The next unlock (40.4M BLUR to insiders/investors, ~1.3% of total supply) is Dec 14, just outside the window.",
+   "news": [
+    {
+     "title": "Blur disables its contract-upgrade wallet, leaving ~545.6 ETH stuck in 315 contracts with no direct rescue route",
+     "url": "https://thedefiant.io/news/security/blur-disables-upgrades-removing-an-eth-rescue-route",
+     "date": "Nov 22",
+     "new": true
+    }
+   ],
+   "unlocks": []
+  },
+  "SYRUP": {
+   "side": "short",
+   "label": "bearish",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "Maple Finance is an onchain lending platform making overcollateralized loans to institutions and offering yield products such as syrupUSDC. SYRUP is its governance token, and part of protocol revenue buys it back.",
+   "competitors": [
+    "Aave (Horizon)",
+    "Centrifuge",
+    "Goldfinch",
+    "Clearpool"
+   ],
+   "about_checked_at": "2026-11-13T02:27:14Z",
+   "stance": "supports",
+   "summary": "SYRUP is near record lows (~$0.067-0.07, down ~58% in 30 days) after leadership exits, shrinking syrupUSDC assets and now a collateral scare, even though the 400 BTC was accounted for. No scheduled unlocks remain.",
+   "news": [
+    {
+     "title": "Bitquery flags a 400 BTC gap in Maple's syrupUSDC collateral wallets, then confirms the BTC sits in an unlisted wallet and loans are covered",
+     "url": "https://thedefiant.io/news/defi/bitquery-finds-400-btc-gap-in-maple-s-listed-wallets",
+     "date": "Nov 23",
+     "new": true
+    },
+    {
+     "title": "SYRUP slides about 11% after the collateral-gap reports",
+     "url": "https://tradersunion.com/news/cryptocurrency-news/show/4389779-maple-syrup-slides-10-69percent-today/",
+     "date": "Nov 24",
+     "new": true
+    }
+   ],
    "unlocks": []
   },
   "MELANIA": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
+   "checked_at": "2026-11-29T02:26:48Z",
    "about": "MELANIA is a Solana memecoin launched in January 2025 and linked to Melania Trump. It has no product utility and trades purely on sentiment and attention.",
    "competitors": [
     "Official Trump (TRUMP)",
@@ -518,38 +321,14 @@
    ],
    "about_checked_at": "2026-11-22T02:25:59Z",
    "stance": "neutral",
-   "summary": "No MELANIA-specific catalyst since Nov 15. Coverage of Trump-family tokens remains negative (MELANIA is about 99% off its peak, and the TRUMP coin is at 2026 lows). Tokenomics.com shows the vesting schedule ended Jan 2026, so no unlocks are due through Dec 6.",
+   "summary": "No MELANIA-specific news in Nov 22-29; the token is about 99% off its peak. It is fully unlocked, so no supply events are due.",
    "news": [],
-   "unlocks": []
-  },
-  "POPCAT": {
-   "side": "short",
-   "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "Popcat is a Solana memecoin built around the viral 'popping cat' internet meme. It has no utility beyond trading and community or speculative use.",
-   "competitors": [
-    "Mew (MEW)",
-    "Bonk (BONK)",
-    "dogwifhat (WIF)",
-    "Mog Coin (MOG)"
-   ],
-   "about_checked_at": "2026-11-22T02:25:59Z",
-   "stance": "neutral",
-   "summary": "The only fresh headline is a former Robinhood engineer pleading guilty to front-running listings, POPCAT among them, on Hyperliquid. It names no wrongdoing by the token itself, and there are no unlocks because supply is fully circulating. The roughly 25% weekly slide reflects the broad memecoin selloff, not a POPCAT-specific catalyst.",
-   "news": [
-    {
-     "title": "Ex-Robinhood engineer pleads guilty to front-running token listings, including POPCAT, via Hyperliquid perps",
-     "url": "https://news.bitcoin.com/exchanges/ex-robinhood-engineer-pleads-guilty-hyperliquid-front-running/",
-     "date": "Nov 17",
-     "new": true
-    }
-   ],
    "unlocks": []
   },
   "FARTCOIN": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
+   "checked_at": "2026-11-29T02:26:48Z",
    "about": "Fartcoin is a Solana memecoin that grew out of an AI-generated joke from the Truth Terminal bot. It has no product utility and is traded purely for speculation and community attention.",
    "competitors": [
     "Bonk (BONK)",
@@ -558,61 +337,93 @@
     "Goatseus Maximus (GOAT)"
    ],
    "about_checked_at": "2026-11-15T02:26:14Z",
-   "stance": "supports",
-   "summary": "A small exchange delisting adds a mild negative on top of a roughly 29% weekly drop during extreme market fear. Supply is fully circulating, so no unlocks are due, and nothing positive surfaced that would argue against the bearish chart.",
-   "news": [
-    {
-     "title": "MGBX delists FARTCOIN/USDT spot pair on Nov 19, citing low liquidity and volume",
-     "url": "https://www.mgbx.com/cms/pt/announcement/delistings/spot-delisting-mgbx-to-delist-spot-trading-pairs-w-clawnch-home-soph-fartcoin",
-     "date": "Nov 17",
-     "new": true
-    }
-   ],
+   "stance": "neutral",
+   "summary": "No dated news in Nov 22-29 beyond small-exchange delistings the week before (MGBX Nov 19, CoinTR Nov 20). Supply is fully circulating, so price mostly follows memecoin and SOL sentiment.",
+   "news": [],
    "unlocks": []
   },
-  "PENGU": {
+  "BERA": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "PENGU is the Solana-based community and brand token of the Pudgy Penguins NFT franchise. It is used for community rewards, games and the brand's wider consumer ecosystem (toys, media).",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "Berachain is an EVM-compatible Layer-1 using Proof-of-Liquidity, where validators direct rewards to liquidity providers. BERA is the gas and staking token, while BGT handles governance and reward emissions.",
    "competitors": [
-    "Bonk (BONK)",
-    "dogwifhat (WIF)",
-    "Fartcoin (FARTCOIN)",
-    "Doodles (DOOD)"
+    "Monad",
+    "Sei",
+    "Sonic",
+    "Avalanche"
    ],
    "about_checked_at": "2026-11-22T02:25:59Z",
    "stance": "supports",
-   "summary": "PENGU lost about 27% in a week amid a broad altcoin selloff, and Igloo is shutting its Abstract L2 on Dec 15, which adds ecosystem uncertainty even though PENGU itself is not on Abstract. The next unlock (703.92M PENGU, team/company) is on Dec 17, outside this window, so supply is not an immediate factor.",
+   "summary": "BERA is near record lows (~$0.08). A distressed treasury holder adds overhang risk if forced to sell, and daily investor unlocks add steady supply, both in line with the bearish chart.",
    "news": [
     {
-     "title": "Pudgy Penguins opens migration tool ahead of Abstract L2 shutdown on Dec 15; PENGU not directly affected",
-     "url": "https://coinmarketcap.com/community/articles/6aff4d123336f942e87b18c9",
-     "date": "Nov 19",
+     "title": "BERA treasury firm Greenlane warns it may not survive the next 12 months; its BERA holdings fell to ~$8.5M from $21.8M",
+     "url": "https://finance.yahoo.com/markets/crypto/articles/former-vape-seller-issues-survival-051103925.html",
+     "date": "Nov 23",
      "new": true
     }
    ],
-   "unlocks": []
+   "unlocks": [
+    {
+     "date": "Nov 29",
+     "date_iso": "2026-11-29",
+     "amount": "~437K BERA per day (~6.55M BERA over Nov 29-Dec 13)",
+     "pct_supply": null,
+     "note": "Daily linear unlock to investor and team rounds. DropsTab: 436,899 BERA/day (0.09% of total supply); CryptoRank: 436.63K on Nov 29.",
+     "source": "https://dropstab.com/coins/berachain/vesting",
+     "new": true
+    }
+   ]
   },
-  "KAITO": {
+  "APEX": {
    "side": "short",
    "label": "bearish",
-   "checked_at": "2026-11-22T02:25:59Z",
-   "about": "Kaito is an AI-driven crypto research and InfoFi platform that ranks social attention and links brands with creators. KAITO is used for staking, governance and access to platform rewards.",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "ApeX Protocol runs ApeX Omni, a multichain perpetual-futures DEX. APEX is its governance and utility token, used for staking rewards, fee perks and incentives.",
    "competitors": [
-    "Cookie DAO (COOKIE)",
-    "Arkham (ARKM)",
-    "Galxe (G)",
-    "Wallchain"
+    "Hyperliquid",
+    "dYdX",
+    "edgeX",
+    "Aster"
    ],
-   "about_checked_at": "2026-11-05T14:40:28Z",
+   "about_checked_at": "2026-11-29T02:26:48Z",
+   "stance": "neutral",
+   "summary": "No APEX token news in the window; ApeX Omni closing 17 of its own perp markets on Nov 25 is housekeeping. Cliff unlocks are finished per Tokenomist and DropsTab.",
+   "news": [],
+   "unlocks": []
+  },
+  "ACE": {
+   "side": "short",
+   "label": "bearish",
+   "checked_at": "2026-11-29T02:26:48Z",
+   "about": "Fusionist (ACE) is a Web3 gaming project with sci-fi strategy titles and its own Endurance chain. ACE is the gas token and in-game currency for that ecosystem.",
+   "competitors": [
+    "Gala (GALA)",
+    "Illuvium (ILV)",
+    "Beam (BEAM)",
+    "Xai (XAI)"
+   ],
+   "about_checked_at": "2026-11-22T02:25:59Z",
    "stance": "supports",
-   "summary": "The Nov 20 monthly unlock has just passed, and no unlock falls between Nov 22 and Dec 6. Tokenomist dates the next one to Dec 20 (17.6M KAITO; Tokenomist says 3.43% of released supply, while a CoinMarketCal report says 7.29% of circulating). Supply overhang and a roughly 30% monthly decline keep the backdrop bearish.",
+   "summary": "The Nov 22 bridge exploit, exchange suspensions and a contract migration have ACE down about 20% on the week. The Dec 2 restart cuts both ways: a clean recovery could spark a relief bounce, while delays would add pressure. Next unlock (~2.85M ACE) is Dec 18, outside the window.",
    "news": [
     {
-     "title": "Report flags up to 17.6M KAITO unlocking in December across team, investors, foundation and ecosystem",
-     "url": "https://www.tradingview.com/news/coinmarketcal:c4edfc889094b:0-kaito-up-to-17-6-million-tokens-unlock-dec-2026/",
-     "date": "Nov 18",
+     "title": "Leaked minting key lets an attacker mint unauthorised ACE on BNB Chain (~$5.7M losses); Gate, Bithumb, MEXC, KuCoin and others suspend ACE or roll back trades",
+     "url": "https://www.bitrue.com/blog/fusionist-ace-hack-bridge-exploit",
+     "date": "Nov 24",
+     "new": true
+    },
+    {
+     "title": "Fusionist pauses Endurance mainnet for a security upgrade while a new bridge and BEP-20 ACE contract are audited",
+     "url": "https://www.tokenpost.com/news/technology/62826",
+     "date": "Nov 26",
+     "new": true
+    },
+    {
+     "title": "Fusionist plans Endurance mainnet restart on Dec 2 with asset recovery and a hard fork",
+     "url": "https://www.tokenpost.com/news/technology/63623",
+     "date": "Nov 27",
      "new": true
     }
    ],
