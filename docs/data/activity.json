@@ -1,17 +1,17 @@
 {
- "generated_at": "2026-11-30T21:08:18+00:00",
+ "generated_at": "2026-12-01T06:50:04+00:00",
  "note": "Activity only, no score. No trade.xyz or Hyperliquid airdrop criteria have been announced; $5M lifetime volume is the bar trade.xyz's ended waitlist used.",
  "wallets": {
   "\u20265EaE": {
-   "lifetime_volume": 257584.86,
+   "lifetime_volume": 257647.76,
    "ref_volume": 5000000,
    "ref_progress_pct": 5.2,
-   "fills_seen": 764,
+   "fills_seen": 768,
    "first_fill": "2025-09-02",
-   "last_fill": "2026-11-30",
-   "days_active": 153,
-   "days_active_30d": 19,
-   "months_active": 12,
+   "last_fill": "2026-12-01",
+   "days_active": 154,
+   "days_active_30d": 20,
+   "months_active": 13,
    "markets": {
     "crypto": 58,
     "spot": 5,
@@ -20,16 +20,16 @@
     "cash": 1
    },
    "volume_by_market": {
-    "crypto": 225505.38,
+    "crypto": 225568.29,
     "xyz": 28217.27,
     "km": 1856.89,
     "spot": 1015.33,
     "cash": 942.76
    },
    "maker_share_pct": 29.2,
-   "fees_paid": 193.46,
+   "fees_paid": 193.48,
    "builder_fees_paid": 98.63,
-   "volume_in_fills": 257537.63
+   "volume_in_fills": 257600.54
   },
   "\u20263991": {
    "lifetime_volume": 148715.79,
