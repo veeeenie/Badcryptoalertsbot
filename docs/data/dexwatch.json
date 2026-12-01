@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-01T10:10:54+00:00",
+ "generated_at": "2026-12-01T11:11:09+00:00",
  "tokens": [
   {
    "key": "solana:hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
@@ -550,6 +550,10 @@
     [
      "2026-12-01T10:10+00:00",
      0.1652
+    ],
+    [
+     "2026-12-01T11:11+00:00",
+     0.1652
     ]
    ],
    "levels": {},
@@ -559,13 +563,13 @@
    "url": "https://dexscreener.com/solana/hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
    "price": 0.1652,
    "ch1h": null,
-   "ch6h": 0.02,
-   "ch24h": 2.47,
-   "vol24": 934039.64,
-   "liq": 3434592.59,
-   "mcap": 147129131.0,
-   "fdv": 330448492.0,
-   "ch7d": -2.54,
+   "ch6h": -0.04,
+   "ch24h": 2.8,
+   "vol24": 915707.81,
+   "liq": 3434421.34,
+   "mcap": 147132508.0,
+   "fdv": 330456076.0,
+   "ch7d": 1.91,
    "alerts": []
   }
  ]
