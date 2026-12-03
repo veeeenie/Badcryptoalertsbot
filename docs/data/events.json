@@ -1,17 +1,12 @@
 {
- "generated_at": "2026-12-02T09:10:51+00:00",
+ "generated_at": "2026-12-03T04:19:46+00:00",
  "positions": [],
  "orders": [],
  "settled": [
   {
    "title": "class priceBinary \u00b7 underlying BTC \u00b7 expiry 20261119-0600 \u00b7 targetPrice 64667 \u00b7 period 1d",
-   "pnl": -1.25,
+   "pnl": 0.0,
    "time": "2026-11-19T06:00+00:00"
-  },
-  {
-   "title": "HYPE above 95.00",
-   "pnl": 0.32,
-   "time": "2026-11-18T23:07+00:00"
   }
  ],
  "names": {
