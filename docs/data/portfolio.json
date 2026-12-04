@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T18:08:31+00:00",
+ "generated_at": "2026-12-04T19:08:37+00:00",
  "start": "2026-10-09",
  "note": "Week ends are Fridays 23:59 IST. Values include deposits and withdrawals.",
  "weeks": [
@@ -66,11 +66,19 @@
     "\u20263991": 0.96
    },
    "total": 72.88
+  },
+  {
+   "week_end": "2026-12-04",
+   "wallets": {
+    "\u20265EaE": 68.32,
+    "\u20263991": 0.95
+   },
+   "total": 69.27
   }
  ],
  "current": {
-  "\u20265EaE": 68.47,
-  "\u20263991": 0.95
+  "\u20265EaE": 68.75,
+  "\u20263991": 0.96
  },
- "current_total": 69.42
+ "current_total": 69.71
 }
