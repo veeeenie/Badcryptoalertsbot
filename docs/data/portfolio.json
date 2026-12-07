@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:08:21+00:00",
+ "generated_at": "2026-12-07T12:08:21+00:00",
  "start": "2026-10-09",
  "note": "Week ends are Fridays 23:59 IST. Values include deposits and withdrawals.",
  "weeks": [
@@ -77,8 +77,8 @@
   }
  ],
  "current": {
-  "\u20265EaE": 71.46,
+  "\u20265EaE": 71.1,
   "\u20263991": 0.94
  },
- "current_total": 72.4
+ "current_total": 72.04
 }
