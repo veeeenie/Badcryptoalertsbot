@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:08:36+00:00",
+ "generated_at": "2026-12-09T22:24:30+00:00",
  "note": "Activity only, no score. No trade.xyz or Hyperliquid airdrop criteria have been announced; $5M lifetime volume is the bar trade.xyz's ended waitlist used.",
  "wallets": {
   "\u20265EaE": {
@@ -10,7 +10,7 @@
    "first_fill": "2025-09-02",
    "last_fill": "2026-12-03",
    "days_active": 156,
-   "days_active_30d": 16,
+   "days_active_30d": 15,
    "months_active": 13,
    "markets": {
     "crypto": 58,
