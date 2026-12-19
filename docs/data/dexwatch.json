@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T10:10:54+00:00",
+ "generated_at": "2026-12-19T11:10:54+00:00",
  "tokens": [
   {
    "key": "solana:hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
@@ -486,6 +486,10 @@
     [
      "2026-12-19T10:10+00:00",
      0.1495
+    ],
+    [
+     "2026-12-19T11:10+00:00",
+     0.1492
     ]
    ],
    "levels": {},
@@ -493,15 +497,15 @@
    "quote": "USDC",
    "dex": "raydium",
    "url": "https://dexscreener.com/solana/hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
-   "price": 0.1495,
-   "ch1h": 0.24,
-   "ch6h": 0.57,
-   "ch24h": 3.06,
-   "vol24": 469399.75,
-   "liq": 2679953.44,
-   "mcap": 134081393.0,
-   "fdv": 299137408.0,
-   "ch7d": 12.75,
+   "price": 0.1492,
+   "ch1h": -0.19,
+   "ch6h": 0.34,
+   "ch24h": 2.49,
+   "vol24": 463597.96,
+   "liq": 2676487.64,
+   "mcap": 133828282.0,
+   "fdv": 298572714.0,
+   "ch7d": 12.52,
    "alerts": []
   }
  ]
