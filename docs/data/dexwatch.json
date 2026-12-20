@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T10:48:32+00:00",
+ "generated_at": "2026-12-20T11:10:56+00:00",
  "tokens": [
   {
    "key": "solana:hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
@@ -578,6 +578,10 @@
     [
      "2026-12-20T10:48+00:00",
      0.1543
+    ],
+    [
+     "2026-12-20T11:10+00:00",
+     0.1543
     ]
    ],
    "levels": {},
@@ -586,13 +590,13 @@
    "dex": "raydium",
    "url": "https://dexscreener.com/solana/hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
    "price": 0.1543,
-   "ch1h": 0.34,
-   "ch6h": 1.75,
-   "ch24h": 3.37,
-   "vol24": 236565.9,
-   "liq": 2738501.6,
-   "mcap": 138362544.0,
-   "fdv": 308688715.0,
+   "ch1h": 0.33,
+   "ch6h": 1.77,
+   "ch24h": 3.41,
+   "vol24": 236791.8,
+   "liq": 2739016.68,
+   "mcap": 138400758.0,
+   "fdv": 308773969.0,
    "ch7d": 14.47,
    "alerts": []
   }
