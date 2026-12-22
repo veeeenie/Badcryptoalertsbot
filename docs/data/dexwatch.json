@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T07:10:39+00:00",
+ "generated_at": "2026-12-22T08:50:47+00:00",
  "tokens": [
   {
    "key": "solana:hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
@@ -7,10 +7,6 @@
    "chain": "solana",
    "pair": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
    "hist": [
-    [
-     "2026-12-14T08:18+00:00",
-     0.1391
-    ],
     [
      "2026-12-14T09:11+00:00",
      0.1389
@@ -702,6 +698,10 @@
     [
      "2026-12-22T07:10+00:00",
      0.145
+    ],
+    [
+     "2026-12-22T08:50+00:00",
+     0.1457
     ]
    ],
    "levels": {},
@@ -709,15 +709,15 @@
    "quote": "USDC",
    "dex": "raydium",
    "url": "https://dexscreener.com/solana/hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
-   "price": 0.145,
-   "ch1h": -0.43,
-   "ch6h": -1.22,
-   "ch24h": -2.63,
-   "vol24": 357761.54,
-   "liq": 2626699.49,
-   "mcap": 130068891.0,
-   "fdv": 290185463.0,
-   "ch7d": 6.38,
+   "price": 0.1457,
+   "ch1h": 0.5,
+   "ch6h": -0.59,
+   "ch24h": -1.73,
+   "vol24": 370702.7,
+   "liq": 2635556.77,
+   "mcap": 130690974.0,
+   "fdv": 291573339.0,
+   "ch7d": 7.05,
    "alerts": []
   }
  ]
