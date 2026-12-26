@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T02:11:17+00:00",
+ "generated_at": "2026-12-26T02:15:34+00:00",
  "tokens": [
   {
    "key": "solana:hnhpjpjgbg2kwnimtnw8cvbhvk1hfog3rc3kjnyc23td",
@@ -7,10 +7,6 @@
    "chain": "solana",
    "pair": "HnhpJPJgBG2KwniMTNW8cVBHvk1hFog3RC3kjnyc23tD",
    "hist": [
-    [
-     "2026-12-18T02:14+00:00",
-     0.1471
-    ],
     [
      "2026-12-18T03:10+00:00",
      0.1465
@@ -845,6 +841,10 @@
     ],
     [
      "2026-12-26T02:11+00:00",
+     0.151
+    ],
+    [
+     "2026-12-26T02:15+00:00",
      0.151
     ]
    ],
