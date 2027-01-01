@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T23:11:18+00:00",
+ "generated_at": "2027-01-01T00:12:40+00:00",
  "us": {
   "policy": {
    "lo": 4.0,
@@ -83,6 +83,8 @@
  },
  "us_cpi_checked": "2026-12-31T18:42:36+00:00",
  "errors": [
+  "US real yield: HTTPError",
+  "US 10Y: HTTPError",
   "RBI repo: ValueError"
  ]
 }
