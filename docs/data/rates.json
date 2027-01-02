@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T17:08:02+00:00",
+ "generated_at": "2027-01-02T18:11:06+00:00",
  "us": {
   "policy": {
    "lo": 4.0,
@@ -81,7 +81,7 @@
   "2026-12-31": 7.328,
   "2027-01-01": 7.342
  },
- "us_cpi_checked": "2027-01-02T12:10:59+00:00",
+ "us_cpi_checked": "2027-01-02T18:11:05+00:00",
  "errors": [
   "US real yield: HTTPError",
   "US 10Y: HTTPError",
